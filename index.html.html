@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>速干T | 專為所有運動愛好者打造的極致速乾體驗</title>
+  <!-- 載入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 載入 Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      scroll-behavior: smooth;
+    }
+    /* 戶外行山風格：森林綠漸層與等高線質感 */
+    .brand-gradient {
+      background: linear-gradient(160deg, #1a2e22 0%, #243b2d 45%, #3d4035 100%);
+      position: relative;
+    }
+    .trail-pattern {
+      background-image: radial-gradient(rgba(217, 179, 108, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .mountain-divider {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,120 L180,40 L340,90 L560,20 L780,85 L980,30 L1200,95 L1200,120 Z' fill='%231c2620'/%3E%3C/svg%3E");
+      background-size: cover;
+      background-position: bottom;
+    }
+    .outdoor-badge {
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body class="bg-[#141c17] text-stone-100 antialiased selection:bg-amber-400 selection:text-stone-950">
+
+  <!-- 1. 頁首導覽列 -->
+  <header class="sticky top-0 z-50 bg-[#141c17]/90 backdrop-blur-md border-b border-stone-700/60 shadow-lg">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center space-x-2.5 group">
+        <span class="w-9 h-9 outdoor-badge bg-amber-400 flex items-center justify-center text-stone-950 font-black text-lg shadow-md group-hover:scale-105 transition">
+          <span>山</span>
+        </span>
+        <span class="text-xl font-black tracking-wider text-stone-100">速干T</span>
+      </a>
+      <!-- 手機版與電腦版皆適用的快速錨點 -->
+      <nav class="flex items-center space-x-4 sm:space-x-6 text-sm font-bold text-stone-300">
+        <a href="#products" class="hover:text-amber-400 transition">產品</a>
+        <a href="#features" class="hover:text-amber-400 transition">特點</a>
+        <a href="#video" class="hover:text-amber-400 transition hidden sm:inline">短片</a>
+        <a href="#pricing" class="px-4 py-1.5 outdoor-badge bg-amber-400 text-stone-950 hover:bg-amber-300 transition shadow-sm font-black">
+          價錢
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. 頁首主視覺區 (戶外行山背景 + 品牌名稱 + 宣傳標語) & 5. 宣傳圖位置 -->
+    <section class="brand-gradient trail-pattern text-white relative overflow-hidden">
+      <!-- 背景山岳剪影裝飾 -->
+      <div class="absolute inset-0 opacity-20 pointer-events-none">
+        <svg class="w-full h-full object-cover" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 420L240 210L480 350L780 120L1080 310L1280 190L1440 300V600H0V420Z" fill="#0d1410"/>
+          <path d="M0 480L190 310L420 430L690 250L960 400L1210 270L1440 390V600H0V480Z" fill="#18241d"/>
+        </svg>
+      </div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-24 grid grid-cols-1 md:grid-cols-2 gap-8 items-center relative z-10">
+        <!-- 左側文字區 -->
+        <div class="space-y-5 text-center md:text-left">
+          <span class="inline-block px-4 py-1 outdoor-badge bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-bold tracking-widest">
+            戶外行山・專為所有愛好運動的人士而設
+          </span>
+          <h1 class="text-5xl sm:text-6xl font-black tracking-wider leading-none text-white drop-shadow-md">
+            速干<span class="text-amber-400">T</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-stone-200 font-bold leading-relaxed">
+            踏上山徑，極致速乾——無論翻山越嶺、海岸健行或日常運動，時刻保持乾爽自在！
+          </p>
+          <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+            <a href="#products" class="px-7 py-3 outdoor-badge bg-amber-400 text-stone-950 font-black hover:bg-amber-300 transition shadow-lg shadow-amber-400/20 text-center">
+              探索全系列款式
+            </a>
+            <a href="#pricing" class="px-7 py-3 outdoor-badge bg-stone-900/70 border border-stone-500 text-stone-100 font-bold hover:border-amber-400 hover:text-amber-300 transition text-center">
+              查看價錢 (99¥-999¥)
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. 主宣傳圖位置 -->
+        <div class="w-full">
+          <div class="rounded-xl overflow-hidden shadow-2xl border-2 border-amber-400/40 bg-stone-900 aspect-[4/3] relative">
+            <img 
+              src="https://placehold.co/800x600/26362c/fbbf24?text=%E6%88%B6%E5%A4%96%E8%A1%8C%E5%B1%B1%E4%B8%BB%E8%A6%96%E8%A6%BA" 
+              alt="速干T 戶外行山主視覺宣傳圖"
+              onerror="this.src='https://placehold.co/800x600/1c2620/fbbf24?text=Hiking+QuickDry+T'"
+              class="w-full h-full object-cover"
+            >
+            <div class="absolute bottom-3 left-3 right-3 bg-[#141c17]/85 backdrop-blur-sm border-l-4 border-amber-400 px-3 py-2 text-xs text-stone-100 flex items-center justify-between">
+              <span class="font-medium">宣傳圖位置：建議放置山徑登頂實拍圖</span>
+              <span class="font-black text-amber-400">4:3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 底部山峰分界裝飾 -->
+      <div class="h-10 sm:h-14 w-full mountain-divider relative z-10"></div>
+    </section>
+
+    <!-- 3. 產品特點區 -->
+    <section id="features" class="py-12 sm:py-16 bg-[#1c2620]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-amber-400 font-bold text-xs tracking-widest uppercase mb-1">TRAIL PERFORMANCE</p>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mb-3">產品三大核心特點</h2>
+          <p class="text-stone-300 text-sm sm:text-base">針對長途行山流汗與多變戶外氣候設計，兼顧機能與自然穿搭美感。</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- 特點 1：速干 -->
+          <div class="p-6 rounded-xl bg-[#141c17] border border-stone-700/70 border-t-4 border-t-amber-400 hover:-translate-y-1 transition shadow-lg">
+            <div class="w-12 h-12 outdoor-badge bg-amber-400 text-stone-950 flex items-center justify-center mb-4 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-black text-white mb-2">極致速乾</h3>
+            <p class="text-stone-300 text-sm leading-relaxed">
+              採用輕盈透氣吸濕排汗布料，迅速將汗水導離肌膚表面並蒸發，登高吹風不著涼，時刻保持乾爽。
+            </p>
+          </div>
+
+          <!-- 特點 2：款式多樣 -->
+          <div class="p-6 rounded-xl bg-[#141c17] border border-stone-700/70 border-t-4 border-t-emerald-500 hover:-translate-y-1 transition shadow-lg">
+            <div class="w-12 h-12 outdoor-badge bg-emerald-500 text-stone-950 flex items-center justify-center mb-4 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-black text-white mb-2">款式多樣</h3>
+            <p class="text-stone-300 text-sm leading-relaxed">
+              涵蓋長身、短身、長袖、短袖與緊身版型，滿足登山、健行、水上活動與日常穿搭等各種需求。
+            </p>
+          </div>
+
+          <!-- 特點 3：顏色多樣 -->
+          <div class="p-6 rounded-xl bg-[#141c17] border border-stone-700/70 border-t-4 border-t-orange-400 hover:-translate-y-1 transition shadow-lg">
+            <div class="w-12 h-12 outdoor-badge bg-orange-400 text-stone-950 flex items-center justify-center mb-4 shadow-sm">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-black text-white mb-2">顏色多樣</h3>
+            <p class="text-stone-300 text-sm leading-relaxed">
+              精選豐富色系搭配山系大地色、海系蔚藍色與日常百搭色，讓你輕鬆融入山林並展現個人風格。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 產品介紹區 -->
+    <section id="products" class="py-12 sm:py-16 bg-[#141c17] border-t border-stone-800 trail-pattern">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-emerald-400 font-bold text-xs tracking-widest uppercase mb-1">OUTDOOR COLLECTION</p>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mb-3">全系列產品介紹</h2>
+          <p class="text-stone-300 text-sm sm:text-base">
+            專為所有愛好運動的人士打造，自由配搭版型與主題系列，從郊野山徑到城市日常無縫切換。
+          </p>
+        </div>
+
+        <!-- 版型介紹 -->
+        <div class="mb-10">
+          <h3 class="text-lg font-black text-white mb-4 flex items-center">
+            <span class="w-2 h-6 bg-amber-400 rounded-sm mr-3 inline-block"></span>
+            多樣剪裁版型
+          </h3>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+            <div class="bg-[#1c2620] rounded-xl p-4 border border-stone-700/70 hover:border-amber-400/60 transition text-center">
+              <div class="text-2xl mb-1">👕</div>
+              <h4 class="font-black text-white">長身款</h4>
+              <p class="text-xs text-stone-300 mt-1">修身遮胯・俐落有型</p>
+            </div>
+            <div class="bg-[#1c2620] rounded-xl p-4 border border-stone-700/70 hover:border-amber-400/60 transition text-center">
+              <div class="text-2xl mb-1">🩳</div>
+              <h4 class="font-black text-white">短身款</h4>
+              <p class="text-xs text-stone-300 mt-1">輕盈顯高・活動自如</p>
+            </div>
+            <div class="bg-[#1c2620] rounded-xl p-4 border border-stone-700/70 hover:border-amber-400/60 transition text-center">
+              <div class="text-2xl mb-1">🧥</div>
+              <h4 class="font-black text-white">長袖款</h4>
+              <p class="text-xs text-stone-300 mt-1">防曬護臂・山徑必備</p>
+            </div>
+            <div class="bg-[#1c2620] rounded-xl p-4 border border-stone-700/70 hover:border-amber-400/60 transition text-center">
+              <div class="text-2xl mb-1">🏃</div>
+              <h4 class="font-black text-white">短袖款</h4>
+              <p class="text-xs text-stone-300 mt-1">經典百搭・極致透氣</p>
+            </div>
+            <div class="bg-[#1c2620] rounded-xl p-4 border border-stone-700/70 hover:border-amber-400/60 transition text-center col-span-2 sm:col-span-1">
+              <div class="text-2xl mb-1">💪</div>
+              <h4 class="font-black text-white">緊身款</h4>
+              <p class="text-xs text-stone-300 mt-1">貼合肌群・支撐訓練</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 主題系列與色系 -->
+        <h3 class="text-lg font-black text-white mb-4 flex items-center">
+          <span class="w-2 h-6 bg-emerald-400 rounded-sm mr-3 inline-block"></span>
+          三大主題系列與不同色系
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- 山系 -->
+          <div class="bg-[#1c2620] rounded-xl overflow-hidden border border-stone-700/70 hover:border-amber-400/60 transition flex flex-col">
+            <img 
+              src="https://placehold.co/600x400/365314/fde68a?text=%E5%B1%B1%E7%B3%BB%E9%80%9F%E4%B9%BE%E7%B3%BB%E5%88%97" 
+              alt="山系速乾系列"
+              class="w-full h-44 object-cover"
+            >
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 class="text-lg font-black text-white mb-1">山系戶外系列</h4>
+                <p class="text-sm text-stone-300 mb-3">專為登山、健行與露營設計，耐磨透氣，輕鬆駕馭多變山林氣候。</p>
+              </div>
+              <div class="flex items-center space-x-2 text-xs text-stone-300">
+                <span>代表色：</span>
+                <span class="w-4 h-4 rounded-full bg-stone-500 border border-stone-300" title="岩石灰"></span>
+                <span class="w-4 h-4 rounded-full bg-emerald-800 border border-stone-300" title="森綠色"></span>
+                <span class="w-4 h-4 rounded-full bg-amber-700 border border-stone-300" title="大地棕"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 海系 -->
+          <div class="bg-[#1c2620] rounded-xl overflow-hidden border border-stone-700/70 hover:border-sky-400/60 transition flex flex-col">
+            <img 
+              src="https://placehold.co/600x400/0c4a6e/bae6fd?text=%E6%B5%B7%E7%B3%BB%E9%80%9F%E4%B9%BE%E7%B3%BB%E5%88%97" 
+              alt="海系速乾系列"
+              class="w-full h-44 object-cover"
+            >
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 class="text-lg font-black text-white mb-1">海系水上系列</h4>
+                <p class="text-sm text-stone-300 mb-3">適合海岸健行、衝浪與夏日戶外，快乾抗黏，隨時迎向陽光海風。</p>
+              </div>
+              <div class="flex items-center space-x-2 text-xs text-stone-300">
+                <span>代表色：</span>
+                <span class="w-4 h-4 rounded-full bg-sky-500 border border-stone-300" title="深海藍"></span>
+                <span class="w-4 h-4 rounded-full bg-cyan-400 border border-stone-300" title="浪花青"></span>
+                <span class="w-4 h-4 rounded-full bg-stone-100 border border-stone-300" title="貝殼白"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 日常運動系列 -->
+          <div class="bg-[#1c2620] rounded-xl overflow-hidden border border-stone-700/70 hover:border-orange-400/60 transition flex flex-col">
+            <img 
+              src="https://placehold.co/600x400/44403c/fdba74?text=%E6%97%A5%E5%B8%B8%E9%81%8B%E5%8B%95%E7%B3%BB%E5%88%97" 
+              alt="日常運動系列"
+              class="w-full h-44 object-cover"
+            >
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 class="text-lg font-black text-white mb-1">日常運動系列</h4>
+                <p class="text-sm text-stone-300 mb-3">適合郊遊、慢跑與休閒穿搭，簡約俐落剪裁，日常也能舒適活動。</p>
+              </div>
+              <div class="flex items-center space-x-2 text-xs text-stone-300">
+                <span>代表色：</span>
+                <span class="w-4 h-4 rounded-full bg-stone-900 border border-stone-300" title="極致黑"></span>
+                <span class="w-4 h-4 rounded-full bg-stone-400 border border-stone-300" title="霧面灰"></span>
+                <span class="w-4 h-4 rounded-full bg-orange-400 border border-stone-300" title="日落橘"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 短片位置 -->
+    <section id="video" class="py-12 sm:py-16 bg-[#1c2620] border-t border-stone-800">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <p class="text-amber-400 font-bold text-xs tracking-widest uppercase mb-1">TRAIL FILM</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-white mb-3">品牌宣傳短片</h2>
+        <p class="text-stone-300 text-sm sm:text-base mb-8">見證「速干T」在高山健行、海岸與日常運動中的出色表現。</p>
+        
+        <!-- 16:9 影片預留容器 -->
+        <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-[#141c17] shadow-2xl border-2 border-stone-700 hover:border-amber-400/60 transition flex flex-col items-center justify-center group cursor-pointer">
+          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-amber-400 text-stone-950 flex items-center justify-center mb-3 group-hover:scale-110 transition shadow-lg shadow-amber-400/30">
+            <svg class="w-8 h-8 sm:w-10 sm:h-10 ml-1" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+          <p class="text-white font-black text-base sm:text-lg">短片播放位置 (16:9)</p>
+          <p class="text-stone-300 text-xs sm:text-sm mt-1">可在此嵌入 MP4 影片或 YouTube 播放器</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 價錢區 -->
+    <section id="pricing" class="py-12 sm:py-16 bg-[#141c17] text-white border-t border-stone-800">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <span class="inline-block px-4 py-1 outdoor-badge bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-bold tracking-widest mb-3">
+          透明實惠定價
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black mb-4">全系列價格區間</h2>
+        <div class="my-6 inline-block px-10 py-5 outdoor-badge bg-amber-400 text-stone-950 shadow-xl shadow-amber-400/20">
+          <span class="inline-block text-4xl sm:text-5xl font-black tracking-tight">99¥ – 999¥</span>
+        </div>
+        <p class="text-stone-300 text-sm sm:text-base max-w-xl mx-auto mb-8">
+          從入門基礎款到高機能專業款，無論您是剛開始行山的郊遊新手或資深山友，都能找到符合預算的「速干T」。
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+          <div class="p-5 rounded-xl bg-[#1c2620] border border-stone-700/70 border-l-4 border-l-emerald-400">
+            <h3 class="font-bold text-emerald-400 text-sm mb-1">入門日常系列</h3>
+            <p class="text-2xl font-black text-white mb-2">99¥ – 249¥</p>
+            <p class="text-xs text-stone-300">短袖款、短身款日常百搭速乾上衣。</p>
+          </div>
+          <div class="p-5 rounded-xl bg-[#1c2620] border border-amber-400/50 border-l-4 border-l-amber-400 shadow-lg shadow-amber-400/5">
+            <h3 class="font-bold text-amber-400 text-sm mb-1">進階訓練系列</h3>
+            <p class="text-2xl font-black text-white mb-2">250¥ – 599¥</p>
+            <p class="text-xs text-stone-200">長身款、緊身款與長袖機能防曬款。</p>
+          </div>
+          <div class="p-5 rounded-xl bg-[#1c2620] border border-stone-700/70 border-l-4 border-l-orange-400">
+            <h3 class="font-bold text-orange-400 text-sm mb-1">山海專業旗艦</h3>
+            <p class="text-2xl font-black text-white mb-2">600¥ – 999¥</p>
+            <p class="text-xs text-stone-300">高階山系戶外與海系水上限定套裝。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. 頁尾 (必須清楚列明課業模擬聲明) -->
+  <footer class="bg-[#0d1410] text-stone-400 py-8 px-4 text-center border-t-2 border-amber-400">
+    <div class="max-w-5xl mx-auto space-y-2">
+      <p class="text-white font-black text-lg tracking-wider">速干<span class="text-amber-400">T</span></p>
+      <p class="text-sm font-bold text-amber-400">此網頁屬課業模擬，而非真實產品</p>
+      <p class="text-xs text-stone-500 pt-1">© 2026 速干T 品牌展示頁 (模擬作業用)</p>
+    </div>
+  </footer>
+
+</body>
+</html>
